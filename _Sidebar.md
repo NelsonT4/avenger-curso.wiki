@@ -1,2 +1,3 @@
-### Sidebar prueba
-Esto es una prueba
+### [Home](Home)
+
+1. [Información](Contact) 
